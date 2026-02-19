@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pre-Birthday Surprise for Didi 💕</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ffdde1, #ee9ca7);
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 20px;
+        }
+        h1 { font-size: 45px; margin-bottom: 20px; }
+        p { font-size: 22px; margin-bottom: 30px; }
+        button {
+            padding: 12px 25px;
+            font-size: 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            background: white;
+            color: #ee9ca7;
+        }
+        button:hover { opacity: 0.8; }
+        .page { display: none; }
+    </style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div id="page1" class="page" style="display:block;">
+    <h1>🎉 Hey didi! 🎉</h1>
+    <p>Are you ready for your pre-birthday surprise?</p>
+    <button onclick="goPage(2)">Yes! 💕</button>
+    <button onclick="alert('Hmm, click Yes to start the fun 😅')">No 😢</button>
+</div>
+
+<!-- Page 2 -->
+<div id="page2" class="page">
+    <h1>Almost your special day! ✨</h1>
+    <p>First question: Are you my partner in crime for all secret snacks?</p>
+    <button onclick="goPage(3)">Yes 💖</button>
+    <button onclick="alert('Oops 😢 try again, you know the snacks too well!')">No 😢</button>
+</div>
+
+<!-- Page 3 -->
+<div id="page3" class="page">
+    <h1>🎈 Fun Memories 🎈</h1>
+    <p>Do you remember the funniest thing we did together?</p>
+    <button onclick="goPage(4)">Yes 😄</button>
+    <button onclick="alert('Hmm, try to remember 😅')">No 😅</button>
+</div>
+
+<!-- Page 4 -->
+<div id="page4" class="page">
+    <h1>🎊 Pre-Birthday Surprise! 🎊</h1>
+    <p>Didi, your birthday is coming in March! 🎂</p>
+    <p>I hope your special day is full of laughter, joy, and all the things you love! ✨</p>
+    <p>Consider this a little teaser of the fun to come 💕</p>
+</div>
+
+<script>
+function goPage(pageNumber) {
+    // Hide all pages
+    let pages = document.querySelectorAll('.page');
+    pages.forEach(page => page.style.display = 'none');
+
+    // Show the selected page
+    document.getElementById('page' + pageNumber).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
